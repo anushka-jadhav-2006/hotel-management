@@ -1,0 +1,454 @@
+/* ==========================================
+   Royal Stay Hotel - Premium Global CSS
+   style.css
+========================================== */
+
+/* Google Font Style Fallback */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:linear-gradient(135deg,#000000,#111111,#1a1a1a);
+    color:#ffffff;
+    min-height:100vh;
+    overflow-x:hidden;
+}
+
+/* ==========================================
+   Common Containers
+========================================== */
+
+.container{
+    width:90%;
+    max-width:1300px;
+    margin:auto;
+    padding:20px;
+}
+
+/* ==========================================
+   Navbar
+========================================== */
+
+nav{
+    width:100%;
+    padding:18px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    position:sticky;
+    top:0;
+    z-index:999;
+    background:rgba(0,0,0,0.65);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid rgba(255,215,0,0.18);
+    box-shadow:0 10px 20px rgba(0,0,0,0.35);
+}
+
+.logo{
+    font-size:30px;
+    font-weight:700;
+    color:gold;
+    letter-spacing:1px;
+}
+
+nav ul{
+    display:flex;
+    gap:25px;
+    list-style:none;
+    flex-wrap:wrap;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#ffffff;
+    font-weight:500;
+    position:relative;
+    transition:0.3s;
+}
+
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    left:0;
+    bottom:-5px;
+    background:gold;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:gold;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+/* ==========================================
+   Hero Section
+========================================== */
+
+.hero{
+    min-height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px;
+}
+
+.hero h1{
+    font-size:58px;
+    color:gold;
+    margin-bottom:15px;
+    animation:fadeUp 1s ease;
+}
+
+.hero p{
+    color:#dddddd;
+    font-size:20px;
+    margin-bottom:30px;
+    animation:fadeUp 1.3s ease;
+}
+
+/* ==========================================
+   Buttons
+========================================== */
+
+.btn,
+button,
+input[type="submit"]{
+    background:linear-gradient(135deg,#ffd700,#d4af37);
+    color:#000;
+    border:none;
+    padding:13px 28px;
+    border-radius:10px;
+    font-weight:700;
+    cursor:pointer;
+    text-decoration:none;
+    display:inline-block;
+    transition:0.35s ease;
+    box-shadow:0 8px 18px rgba(255,215,0,0.25);
+}
+
+.btn:hover,
+button:hover,
+input[type="submit"]:hover{
+    transform:translateY(-3px) scale(1.02);
+    box-shadow:0 14px 25px rgba(255,215,0,0.35);
+}
+
+/* ==========================================
+   Premium Cards
+========================================== */
+
+.card{
+    background:rgba(255,255,255,0.05);
+    backdrop-filter:blur(14px);
+    border:1px solid rgba(255,215,0,0.18);
+    border-radius:20px;
+    padding:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.35);
+    transition:0.4s ease;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 18px 35px rgba(255,215,0,0.15);
+}
+
+/* ==========================================
+   Form Styling
+========================================== */
+
+form{
+    width:100%;
+}
+
+.form-group,
+.input-box{
+    margin-bottom:18px;
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:14px 16px;
+    border-radius:10px;
+    border:1px solid rgba(255,255,255,0.08);
+    outline:none;
+    background:rgba(255,255,255,0.06);
+    color:white;
+    font-size:15px;
+    transition:0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+    border-color:gold;
+    box-shadow:0 0 0 4px rgba(255,215,0,0.08);
+}
+
+textarea{
+    resize:none;
+    min-height:120px;
+}
+
+::placeholder{
+    color:#cfcfcf;
+}
+
+/* ==========================================
+   Tables
+========================================== */
+
+.table-wrap{
+    overflow-x:auto;
+    border-radius:18px;
+}
+
+table{
+    width:100%;
+    min-width:850px;
+    border-collapse:collapse;
+    background:rgba(255,255,255,0.03);
+    backdrop-filter:blur(10px);
+    border-radius:18px;
+    overflow:hidden;
+}
+
+th{
+    background:linear-gradient(135deg,#ffd700,#d4af37);
+    color:#000;
+    text-align:left;
+    padding:15px;
+    font-size:15px;
+}
+
+td{
+    padding:14px;
+    border-bottom:1px solid rgba(255,255,255,0.06);
+    color:#e6e6e6;
+}
+
+tr{
+    transition:0.3s;
+}
+
+tr:hover{
+    background:rgba(255,215,0,0.05);
+}
+
+/* ==========================================
+   Status Colors
+========================================== */
+
+.pending{
+    color:#ffcc00;
+    font-weight:700;
+}
+
+.confirmed{
+    color:#00ff66;
+    font-weight:700;
+}
+
+.cancelled{
+    color:#ff4d4d;
+    font-weight:700;
+}
+
+/* ==========================================
+   Footer
+========================================== */
+
+footer{
+    text-align:center;
+    padding:30px 20px;
+    margin-top:40px;
+    background:rgba(0,0,0,0.6);
+    border-top:1px solid rgba(255,215,0,0.12);
+    color:#d8d8d8;
+}
+
+/* ==========================================
+   Utility
+========================================== */
+
+.text-center{
+    text-align:center;
+}
+
+.mt-20{ margin-top:20px; }
+.mt-30{ margin-top:30px; }
+.mb-20{ margin-bottom:20px; }
+
+.title{
+    color:gold;
+    font-size:38px;
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+/* ==========================================
+   Grid Layout
+========================================== */
+
+.grid-2{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
+.grid-3{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.grid-4{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+/* ==========================================
+   Animations
+========================================== */
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes zoomIn{
+    from{
+        opacity:0;
+        transform:scale(0.8);
+    }
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+.animate-up{
+    animation:fadeUp 1s ease;
+}
+
+.animate-zoom{
+    animation:zoomIn 0.8s ease;
+}
+
+/* ==========================================
+   Scrollbar Styling
+========================================== */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#111;
+}
+
+::-webkit-scrollbar-thumb{
+    background:gold;
+    border-radius:10px;
+}
+
+/* ==========================================
+   Responsive Design
+========================================== */
+
+@media(max-width:992px){
+
+    .grid-4{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .grid-3{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .hero h1{
+        font-size:46px;
+    }
+}
+
+@media(max-width:768px){
+
+    nav{
+        padding:15px 20px;
+        justify-content:center;
+        gap:15px;
+    }
+
+    nav ul{
+        justify-content:center;
+        gap:16px;
+    }
+
+    .grid-2,
+    .grid-3,
+    .grid-4{
+        grid-template-columns:1fr;
+    }
+
+    .hero h1{
+        font-size:38px;
+    }
+
+    .hero p{
+        font-size:17px;
+    }
+
+    .title{
+        font-size:30px;
+    }
+}
+
+@media(max-width:480px){
+
+    .container{
+        width:95%;
+        padding:12px;
+    }
+
+    .logo{
+        font-size:24px;
+    }
+
+    .hero h1{
+        font-size:30px;
+    }
+
+    .btn,
+    button{
+        width:100%;
+        text-align:center;
+    }
+
+    input,
+    select,
+    textarea{
+        padding:12px;
+    }
+}
